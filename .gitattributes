@@ -4,7 +4,9 @@
 *.vert text eol=lf
 *.frag text eol=lf
 *.glsl text eol=lf
-*.md text eol=lf
+# Count Markdown at every depth, including README and files under docs/.
+*.[mM][dD] text eol=lf linguist-language=Markdown linguist-detectable -linguist-documentation
+*.markdown text eol=lf linguist-language=Markdown linguist-detectable -linguist-documentation
 *.txt text eol=lf
 *.mp4 binary
 *.zip binary
