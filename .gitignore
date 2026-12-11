@@ -1,0 +1,16 @@
+# Only source, shader programs and project documentation belong in Git.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/AGENTS.md
+!/src/
+!/src/**/
+!/src/**/*.py
+!/src/**/*.mjs
+!/src/**/*.vert
+!/src/**/*.frag
+!/src/**/*.glsl
+!/src/**/*.md
+!/src/**/*requirements.txt
+!/src/**/OFL.txt

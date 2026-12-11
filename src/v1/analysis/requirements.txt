@@ -1,0 +1,7 @@
+-r ../requirements.txt
+torch==2.7.1
+torchaudio==2.7.1
+demucs==4.1.0
+pypinyin==0.55.0
+huggingface-hub==2.6.0
+safetensors==0.8.0
