@@ -1,5 +1,15 @@
 # 《窗》｜洛天依 · 粉丝二创 MV
 
+![Three.js](https://img.shields.io/badge/Three.js-20242B?logo=three.js&logoColor=white)
+![OpenGL](https://img.shields.io/badge/OpenGL-476678?logo=opengl&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-963B2A?logo=pytorch&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-23546C?logo=numpy&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-326A38?logo=ffmpeg&logoColor=white)
+
+**V7.6 制作技术栈**  
+Three.js 搭建窗框、窗扇和黄铜仪器，Python 通过 ModernGL 调用 GLSL 着色器，逐帧画出玻璃反光、星空和谱面。音频部分用 PyTorch 上的 Demucs 分离声部，再用 NumPy 和 SciPy 从人声中估测主唱与和声的音高，叠到 MIDI 旋律谱旁。最后由 FFmpeg 将画面和原曲合成为 1080p60 成片。
+
 > **主旋律 MIDI 扒谱：木又寸（B 站 UID 456255451）。**  
 > **曲谱原始发布页：[MidiShow《【洛天依原创】窗【张卡斯】》](https://www.midishow.com/midi/262236.html)**  
 > 木又寸于 2026 年 10 月 12 日发布此谱，在机器转录的底稿上做了人工修正。作者允许非商业使用，使用时请注明来源。窗前总谱中带歌词的 207 个主旋律谱音取自这份谱。[扒谱作者的 B 站主页](https://space.bilibili.com/456255451)
