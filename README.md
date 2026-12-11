@@ -38,6 +38,12 @@ GitHub 工程（公开仓库）：https://github.com/SomeVincentZyuMaths/luo-tia
 
 ## 项目与成片
 
+### B 站字幕
+
+[简体中文 SRT](subtitles/chuang.zh-CN.srt) · [带声调拼音＋英文翻译 SRT](subtitles/chuang.pinyin-en.srt)。两轨共用 V7.7 的演唱时间轴，每句从首字起音显示至末字收声；第二轨上行是拼音，下行是本项目为这支 PV 翻译的英文。间奏与片尾留白。
+
+恢复 `render-inputs` 后，在工程根目录运行 `uv run --no-project --python 3.13 src/export_subtitles.py` 即可重新生成。[字幕生成脚本](src/export_subtitles.py)
+
 ### V7.7 画面细读
 
 可以一边[播放 B 站正片](https://www.bilibili.com/video/BV166CozWEKP/)，一边对照下面四张图。它们直接用 V7.7 的分析数据、字体和着色器单独渲染。图里省去了窗景，方便读出每层图形的含义。

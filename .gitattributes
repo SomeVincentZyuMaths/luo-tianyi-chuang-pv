@@ -8,6 +8,7 @@
 *.[mM][dD] text eol=lf linguist-language=Markdown linguist-detectable -linguist-documentation
 *.markdown text eol=lf linguist-language=Markdown linguist-detectable -linguist-documentation
 *.txt text eol=lf
+*.[sS][rR][tT] text eol=lf linguist-language=SubRip-Text linguist-detectable -linguist-documentation -linguist-vendored -linguist-generated
 *.mp4 binary
 *.zip binary
 *.mid binary
