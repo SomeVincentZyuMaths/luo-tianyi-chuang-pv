@@ -17,18 +17,18 @@ P 主：张卡斯（作词、作曲、编曲、调校、混音、原版 PV）
 
 主旋律 MIDI 扒谱：木又寸（B 站 UID 456255451），机器扒谱后人工修正。窗前总谱里的 207 个旋律音符来自这份谱，作者允许非商业使用，使用请注明来源。
 扒谱出处：https://www.midishow.com/midi/262236.html
-GitHub 工程（私有备份）：https://github.com/SomeVincentZyuMaths/luo-tianyi-chuang-pv
+GitHub 工程（公开仓库）：https://github.com/SomeVincentZyuMaths/luo-tianyi-chuang-pv
 
 本片为非商业粉丝二创，欢迎保留署名，用本片自制画面继续非商业二创。原曲、录音、角色、原版 PV、曲谱及素材的版权和相关权益归各自原作者及权利人所有。如有侵权，请 B 站私信联系我删除。
 ```
 
 ## 项目与成片
 
-[V7.6 成片、三张投稿封面与素材备份（GitHub Release）](https://github.com/SomeVincentZyuMaths/luo-tianyi-chuang-pv/releases/tag/v7.6)。本仓库是组织内的私有备份。下文的 `output/`、`midi/` 等相对链接指向本地工程文件。Git 保存 Python、JavaScript、着色器、依赖清单和文档。
+[V7.6 成片、三张投稿封面与素材备份（GitHub Release）](https://github.com/SomeVincentZyuMaths/luo-tianyi-chuang-pv/releases/tag/v7.6)。本仓库公开保存工程源码和版本备份。下文的 `output/`、`midi/` 等相对链接指向本地工程文件。Git 保存 Python、JavaScript、着色器、依赖清单和文档。
 
 ### 下载与还原
 
-登录有仓库访问权的 GitHub CLI 账号后，在工程根目录运行以下命令。可在 `--work-dir` 前添加组名，单独取回 `music`、`video`、`lyric`、`midi`、`image` 或 `render-inputs`。已有同名文件会保留。
+登录 GitHub CLI 后，在工程根目录运行以下命令。可在 `--work-dir` 前添加组名，单独取回 `music`、`video`、`lyric`、`midi`、`image` 或 `render-inputs`。已有同名文件会保留。
 
 ```powershell
 uv run --no-project --python 3.13 src/release_assets.py --work-dir D:\temp\codex\chuang-restore

@@ -1,4 +1,4 @@
-"""Restore V7.6 inputs from the private release. Requires Python 3.11+ and authenticated gh."""
+"""Restore V7.6 inputs from the public release. Requires Python 3.11+ and authenticated gh."""
 import argparse
 import shutil
 import subprocess
