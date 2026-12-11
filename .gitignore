@@ -3,6 +3,8 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/docs/
+!/docs/bilibili-v7.7.png
 !/AGENTS.md
 !/src/
 !/src/**/

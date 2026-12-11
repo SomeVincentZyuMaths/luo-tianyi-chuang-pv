@@ -1,5 +1,9 @@
 # 《窗》｜洛天依 · 粉丝二创 MV
 
+**V7.7 双声部窗前总谱**　[![在哔哩哔哩播放](https://img.shields.io/badge/去_B站播放-FB7299?logo=bilibili&logoColor=white)](https://www.bilibili.com/video/BV166CozWEKP/)
+
+[![B 站投稿页截图：星空窗景前，主唱与和声音轨沿谱面展开](docs/bilibili-v7.7.png)](https://www.bilibili.com/video/BV166CozWEKP/)
+
 ![Three.js](https://img.shields.io/badge/Three.js-20242B?logo=three.js&logoColor=white)
 ![OpenGL](https://img.shields.io/badge/OpenGL-476678?logo=opengl&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
