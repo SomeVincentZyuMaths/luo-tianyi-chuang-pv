@@ -49,6 +49,9 @@ void main(){
             c+=pigment*ribbon*(.42+.35*history+.25*reading)*sqrt(max(0.,bass.g))*available*lane.z;
         } else if(i<=5 && q>=0. && q<=1.){
             float s=i<=2 ? bandAt(vocalBands,f,q*15.)[i-1] : bandAt(colourBands,f,q*15.)[i-3];
+#ifdef MERGED_VOCAL_TONE
+            if(i<=2) s*=.57;
+#endif
             float filament=.82+.18*cos(q*15.*6.28318);
             c+=pigment*pow(max(0.,s),1.08)*filament*(.50+.43*history+.26*reading)*available*lane.z;
         }

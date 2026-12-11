@@ -34,6 +34,7 @@ class ScoreType(v74.ScoreType):
 
 class WindowFolio(v74.AdaptiveFolio):
     atlas_class = ScoreType
+    author_uid = None
 
     @staticmethod
     def note_opacity(x):
@@ -97,6 +98,8 @@ class WindowFolio(v74.AdaptiveFolio):
                 ('name','木又寸',471.,684.,paper,1.),
                 ('source',v74.CARD_DETAILS[0],473.,735.,blue,.94)):
             self.print_text(role,text,x,y,ink,self.fade,scale)
+        if self.author_uid:
+            self.print_text('uid',self.author_uid,473.,630.,blue,self.fade,.90)
         self.text.draw()
         self.ctx.disable(gl.BLEND)
 

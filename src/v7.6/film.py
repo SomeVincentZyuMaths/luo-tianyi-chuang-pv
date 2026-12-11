@@ -26,6 +26,7 @@ class ScoreType(v75.ScoreType):
 
 class WindowFolio(v75.WindowFolio):
     atlas_class = ScoreType
+    beat_offset_x = 0.
 
     def paper_source(self):
         return super().paper_source().replace('#version 330', '#version 330\n#define SEPARATE_VOCAL_STAVES', 1)
@@ -62,7 +63,7 @@ class WindowFolio(v75.WindowFolio):
         swing = math.radians(38.)
         angle = swing*math.cos(math.pi*beat)
         pulse = math.exp(-10.*(beat%1.))
-        pivot_x, pivot_y, radius = 1637., 107., 43.
+        pivot_x, pivot_y, radius = 1637.+self.beat_offset_x, 107., 43.
         brass, face = (1., .76, .49), (.81, .89, .94)
         dark = (.058, .065, .095)
         def point(theta, length):
@@ -100,7 +101,7 @@ class WindowFolio(v75.WindowFolio):
         self.print_text('url', v75.MIDI_URL, 128., 1023., paper, .64, .94)
         if t < v75.SONG_END:
             self.metronome(t)
-            self.add('mono', '95 BPM', 1737., 89., WHITE, .84, scale=.86)
+            self.add('mono', '95 BPM', 1737.+self.beat_offset_x, 89., WHITE, .84, scale=.86)
 
 
 class Film(v75.Film):
