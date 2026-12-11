@@ -38,6 +38,36 @@ GitHub 工程（公开仓库）：https://github.com/SomeVincentZyuMaths/luo-tia
 
 ## 项目与成片
 
+### V7.7 画面细读
+
+可以一边[播放 B 站正片](https://www.bilibili.com/video/BV166CozWEKP/)，一边对照下面四张图。它们直接用 V7.7 的分析数据、字体和着色器单独渲染。图里省去了窗景，方便读出每层图形的含义。
+
+#### 00:03.65 · 主唱与和声怎样一起读
+
+看「漫天星光」的「星」：中间竖线是当前播放位置；字旁的细线来自木又寸的 MIDI 扒谱，青白色亮线跟着录音里估测的主唱音高。下栏的琥珀色线画出较低的和声，较细的珊瑚线表示候选叠唱。两栏背后的明暗纹理来自各自的音色分析。和声线是从分离录音估测的，仍可能混入主唱或伴奏。
+
+![「漫天星光」的逐字 MIDI 音符、主唱音高与两层和声](docs/preview/vocal-score.png)
+
+#### 00:50.80 · 歌词和频谱各自跟着什么走
+
+「都被照亮」按每个字的演唱时间依次高亮。字下方的 96 根圆头柱读取同期整段混音，从左到右覆盖 25 Hz 至 20 kHz。持续的长音也能伴随柱形起伏，因为鼓、低音和其他伴奏同样贡献能量。
+
+![「都被照亮」逐字高亮，下方展示同一刻的 96 个频带](docs/preview/lyric-spectrum.png)
+
+#### 01:23.50 · 间奏里的鼓点与贝斯
+
+三行小符号分别是底鼓的圆点、军鼓的菱形和镲的斜线。从左到右读，可以看到哪些击打同时落下，哪些落在拍与拍之间。最下方薄荷绿的线跟随贝斯音高，上方的色带表现钢琴、吉他和其余伴奏的频带能量。
+
+![间奏的钢琴与吉他色带、三种打击乐符号和贝斯线](docs/preview/rhythm-section.png)
+
+#### 95 BPM · 看摆针怎样数拍
+
+从左往右是一个拍点、半拍后和下一个拍点。摆针在两个端点之间交替，抵达端点时针尖亮起。两端各算一拍，完整来回是两拍。
+
+![同一节拍器在右端、中央和左端的三次独立绘制](docs/preview/metronome.png)
+
+在 Windows 工程根目录用 `uv run --no-project src/v7.7/render_details.py` 可重新生成这四张 PNG。先按下文「下载与还原」恢复 `music` 和 `render-inputs`，并准备好 [工程所用字体](src/README.md)。[细节渲染脚本](src/v7.7/render_details.py) · [V7.7 完整成片下载](https://github.com/SomeVincentZyuMaths/luo-tianyi-chuang-pv/releases/tag/v7.7)
+
 [V7.6 成片、三张投稿封面与素材备份（GitHub Release）](https://github.com/SomeVincentZyuMaths/luo-tianyi-chuang-pv/releases/tag/v7.6)。本仓库公开保存工程源码和版本备份。下文的 `output/`、`midi/` 等相对链接指向本地工程文件。Git 保存 Python、JavaScript、着色器、依赖清单和文档。
 
 ### 下载与还原
