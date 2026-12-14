@@ -7,6 +7,14 @@
 !/docs/bilibili-v7.7.png
 !/docs/preview/
 !/docs/preview/*.png
+!/docs/preview/covers/
+!/docs/preview/covers/*.jpg
+!/docs/preview/frames/
+!/docs/preview/frames/*.jpg
+!/docs/preview/scenes/
+!/docs/preview/scenes/*.jpg
+!/docs/preview/plans/
+!/docs/preview/plans/*.png
 !/subtitles/
 !/subtitles/*.srt
 !/AGENTS.md
