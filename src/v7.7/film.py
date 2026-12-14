@@ -73,7 +73,7 @@ class WindowFolio(v76.WindowFolio):
         self.vocals.draw_traces(self, t, lead, harmony)
 
     def staff_labels(self, frame):
-        self.vocals.guides(self, (1., 1.))
+        self.vocals.guides(self, (self.layout.melody[frame], self.layout.harmony[frame]))
         for lane in list(Lane)[Lane.PIANO:]:
             self.track_label(LABELS[lane], self.rows[lane,0]+arch(LEFT),
                              v76.v75.v74.TRACK_INK[lane], self.layout.label_alpha[frame,lane])

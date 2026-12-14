@@ -44,7 +44,12 @@ function circleMount(room){
 
 export function observatory(){
   const room=new T.Group();circleMount(room);
-  const base=group(room,[-.34,0,.04]);
+  armillary(room,[-.34,0,.04]);
+  return room;
+}
+
+export function armillary(room, position){
+  const base=group(room,position);
   // Three claw feet, stepped rosewood base and a fluted central stem.
   for(let i=0;i<3;i++){
     const a=tau*i/3+.33;
@@ -94,5 +99,5 @@ export function observatory(){
   // An index arm, a fine adjuster and a pearl at its north end.
   cylinder(center,[-.292,.19,-.20],[-.14,.31,-.139],.005,.008,M.brass,0xd0ad72);
   studs(center,[[-.14,.31,-.139]],.015,M.enamel,0xc2c3aa);
-  return room;
+  return base;
 }

@@ -162,6 +162,7 @@ function compass(desk,lenses) {
   cylinder(housing,[0,.027,-.132],[0,.027,-.162],.014,.010,brass,0xb39866);
   const ring=mesh(housing,new T.TorusGeometry(.032,.0052,9,56),[0,.029,-.185],brass,0xc4aa76);
   ring.rotation.x=Math.PI*.46;
+  if (!lenses) return;
   const glass=group(lenses,center);glass.scale.setScalar(scale);
   lathe(glass,[0,0,0],[[0,.071],[.035,.0704],[.070,.0688],[.101,.065],[.115,.060]],
         lens,0x8aada4);
@@ -262,7 +263,7 @@ export function buildInserts() {
   writeSets('inserts',{desk,lenses,far,near});
 }
 
-export {mesh,group,block,lathe,cord,cylinder,patch};
+export {mesh,group,block,lathe,cord,cylinder,patch,survey,compass};
 export function writeSets(filename,groups) {
   const ranges={},buffers=[];let count=0;
   for(const [name,root] of Object.entries(groups)){
